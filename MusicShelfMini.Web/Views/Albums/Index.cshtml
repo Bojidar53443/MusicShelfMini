@@ -1,0 +1,40 @@
+﻿@model AlbumsIndexViewModel
+
+@{
+    ViewData["Title"] = "Албуми";
+}
+
+<h1>Албуми</h1>
+<p>
+    <a asp-action="Create" class="btn btn-primary">Добави албум</a>
+</p>
+@if (!Model.Albums.Any())
+{
+    <p>Няма намерени албуми.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Заглавие</th>
+                <th>Изпълнител</th>
+                <th>Жанр</th>
+                <th>Година</th>
+                <th>Песни</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var album in Model.Albums)
+            {
+                <tr>
+                    <td>@album.Title</td>
+                    <td>@album.ArtistName</td>
+                    <td>@album.GenreName</td>
+                    <td>@album.Year</td>
+                    <td>@album.TrackCount</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="MusicShelfMini.Services/MusicShelfMini.Services.csproj" Id="28ec2fce-d225-422f-b9e9-49be1c8cd84c" />
-  <Project Path="MusicShelfMini1/MusicShelfMini1.csproj" Id="932efc89-c334-4276-8967-51f0025ebe99" />
-  <Project Path="MusicShelfMiniASP/MusicShelfMiniASP.csproj" Id="e90a8d06-2c7c-44d1-bba7-af295c2d1f10" />
+  <Project Path="MusicShelfMini.Data/MusicShelfMini.Data.csproj" Id="006989e0-3735-462b-8c69-a287c28d4cec" />
+  <Project Path="MusicShelfMini.Services/MusicShelfMini.Services.csproj" Id="7ab3f651-5abc-4a78-a51a-b50ac5bf0be4" />
+  <Project Path="MusicShelfMini.Web/MusicShelfMini.Web.csproj" Id="ffb29fbe-8bc3-42ae-b020-6b95f029be18" />
 </Solution>

@@ -1,0 +1,52 @@
+﻿@model AlbumsCreateViewModel
+
+@{
+    ViewData["Title"] = "Добавяне на албум";
+}
+
+<h1>Добавяне на албум</h1>
+
+<form asp-controller="Albums" asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ArtistId" class="form-label"></label>
+        <select asp-for="ArtistId" asp-items="Model.Artists" class="form-select">
+            <option value="">-- Изберете изпълнител --</option>
+        </select>
+        <span asp-validation-for="ArtistId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="GenreId" class="form-label"></label>
+        <select asp-for="GenreId" asp-items="Model.Genres" class="form-select">
+            <option value="">-- Изберете жанр --</option>
+        </select>
+        <span asp-validation-for="GenreId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Year" class="form-label"></label>
+        <input asp-for="Year" class="form-control" />
+        <span asp-validation-for="Year" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TrackCount" class="form-label"></label>
+        <input asp-for="TrackCount" class="form-control" />
+        <span asp-validation-for="TrackCount" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Запази</button>
+    <a asp-action="Index" class="btn btn-secondary">Отказ</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
