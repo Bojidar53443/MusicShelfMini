@@ -15,6 +15,7 @@ public class AlbumsCreateViewModel
     [Display(Name = "Изпълнител")]
     public int ArtistId { get; set; }
 
+
     [Range(1, int.MaxValue, ErrorMessage = "Изберете жанр.")]
     [Display(Name = "Жанр")]
     public int GenreId { get; set; }
