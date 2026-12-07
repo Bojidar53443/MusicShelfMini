@@ -8,6 +8,7 @@ public class AlbumProfile : Profile
 {
     public AlbumProfile()
     {
+
         CreateMap<AlbumsCreateViewModel, AlbumsCreateDto>()
             .ReverseMap();
     }
